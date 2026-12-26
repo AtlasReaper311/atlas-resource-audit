@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.0, Node 24
         with:
           repository: AtlasReaper311/atlas-infra
-          ref: a7d5a123ab04cef0ffb4f509fa41e43af5e5941d
+          ref: d81a357ae03404ab1c571cee3500139b245bf743
           path: atlas-infra-policy
           persist-credentials: false
 
